@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parceria Estratégica · Crescimento Editorial &amp; Inteligência — Pâmylla Lima</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,0,500;9..144,0,600;9..144,1,300;9..144,1,400;9..144,1,500&family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/moontime" rel="stylesheet">
+<style>
+/* =========================================================
+   MUSA VISUAL SYSTEM v2 — Editorial Noir Estratégico
+   Parceria Estratégica · Dois Formatos · Pâmylla Lima · 2026
+   Script: MoonTime · Destaques: Playfair Display
+   ========================================================= */
+:root{
+  --noir-black:#050505;--ink-black:#130E0E;--charcoal-brown:#1F1D1C;
+  --bitter-coffee:#361B14;--burgundy-leather:#582720;--deep-merlot:#741E24;
+  --oxide-red:#9A3A32;--warm-taupe:#9D958D;--paper-beige:#DAD8D4;
+  --bone-white:#EAEAE5;--smoke-gray:#717574;--antique-gold:#B08A57;
+  --grad-wine:radial-gradient(90% 70% at 80% 15%,rgba(154,58,50,0.30),transparent 60%),radial-gradient(80% 60% at 20% 100%,rgba(54,27,20,0.55),transparent 65%),linear-gradient(150deg,#7a2026 0%,#741E24 45%,#4e1318 100%);
+  --grad-tension:radial-gradient(100% 80% at 50% 0%,rgba(116,30,36,0.35),transparent 60%),linear-gradient(180deg,#1a0a0b 0%,#0a0506 100%);
+  --grad-cta:radial-gradient(90% 80% at 50% 10%,rgba(154,58,50,0.32),transparent 60%),linear-gradient(160deg,#361B14 0%,#2a120c 55%,#050505 100%);
+  --grad-bone:linear-gradient(180deg,#EAEAE5 0%,#e4e2dd 100%);
+  --grad-portrait:radial-gradient(70% 55% at 42% 32%,#3a3631 0%,#211d1a 42%,#0d0a09 100%);
+  --shadow-light-card:0 30px 70px rgba(0,0,0,0.5);
+  --font-display:'Fraunces','Times New Roman',serif;
+  --font-editorial:'Bodoni Moda',Georgia,serif;
+  --font-accent:'Playfair Display',Georgia,serif;
+  --font-mono:'JetBrains Mono','Courier New',monospace;
+  --font-script:'MoonTime','Caveat','Brush Script MT',cursive;
+  --font-ui:'Inter',-apple-system,sans-serif;
+  --ease-editorial:cubic-bezier(0.4,0,0.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-ui);font-size:16px;line-height:1.6;color:var(--bone-white);background:var(--noir-black)}
+
+/* film grain */
+.grain{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:0.055;mix-blend-mode:overlay}
+.grain svg{width:100%;height:100%}
+
+/* ============ PAGE SHELL ============ */
+.page{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column}
+.page--wine{background:var(--grad-wine);color:var(--bone-white)}
+.page--tension{background:var(--grad-tension);color:var(--bone-white)}
+.page--cta{background:var(--grad-cta);color:var(--bone-white)}
+.page--bone{background:var(--grad-bone);color:var(--ink-black)}
+.page__pad{padding:clamp(72px,8vw,120px) clamp(28px,7vw,96px);flex:1;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.pageno{position:absolute;bottom:26px;right:clamp(28px,7vw,96px);z-index:5;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.3em;color:rgba(234,234,229,0.4)}
+.page--bone .pageno{color:rgba(19,14,14,0.4)}
+.runhead{position:absolute;top:64px;left:clamp(28px,7vw,96px);z-index:5;font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.28em;text-transform:uppercase;color:rgba(234,234,229,0.32)}
+.page--bone .runhead{color:rgba(19,14,14,0.32)}
+
+/* ============ ATOMS ============ */
+.kicker{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.26em;text-transform:uppercase;color:var(--antique-gold);display:block}
+.ghost-word{position:absolute;font-family:var(--font-display);font-style:italic;font-weight:300;line-height:0.7;color:rgba(234,234,229,0.06);z-index:0;pointer-events:none;user-select:none;letter-spacing:-0.03em}
+.ghost-word--vertical{writing-mode:vertical-rl;font-style:normal;font-weight:500;text-transform:uppercase}
+.page--bone .ghost-word{color:rgba(19,14,14,0.05)}
+.t-display{font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:0.98;letter-spacing:0.005em}
+.t-editorial{font-family:var(--font-editorial);font-style:italic;line-height:1.55}
+.hl{font-family:var(--font-accent);font-style:italic;font-weight:500;text-transform:none}
+.script-accent{font-family:var(--font-script);font-weight:400;text-transform:none;color:var(--bone-white);display:inline-block;transform:rotate(-2deg);text-shadow:0 6px 40px rgba(0,0,0,0.4)}
+.page--bone .script-accent{color:var(--oxide-red);text-shadow:none}
+.filmstrip{position:absolute;top:0;bottom:0;width:14px;z-index:3;background:repeating-linear-gradient(180deg,#050505 0 10px,transparent 10px 22px);opacity:0.5}
+
+/* photo blocks */
+.photo-block{position:relative;overflow:hidden;background:var(--grad-portrait)}
+.photo-block::before{content:'';position:absolute;inset:0;background:radial-gradient(38% 30% at 46% 30%,rgba(220,216,212,0.18),transparent 60%),linear-gradient(180deg,rgba(5,5,5,0.10),rgba(5,5,5,0.6) 90%)}
+.photo-block__caption{position:absolute;left:24px;bottom:22px;z-index:3;font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(234,234,229,0.5);line-height:1.7}
+.photo-block__caption b{color:rgba(234,234,229,0.8);font-weight:500}
+.photo-block__tag{position:absolute;top:24px;left:24px;z-index:3;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--antique-gold)}
+.pgrain{position:absolute;inset:0;opacity:0.16;mix-blend-mode:overlay;pointer-events:none;transition:opacity 1.4s var(--ease-editorial);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* diagram atoms */
+.node{border:1px solid rgba(176,138,87,0.45);padding:14px 22px;font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;text-align:center;background:rgba(5,5,5,0.25)}
+.vline{width:1px;height:26px;background:rgba(176,138,87,0.5);margin:0 auto}
+.rupture{position:relative}
+.rupture::after{content:'✕';position:absolute;right:-34px;top:50%;transform:translateY(-50%);font-family:var(--font-mono);font-size:0.7rem;color:var(--oxide-red)}
+
+/* print */
+@media print{
+  .grain{position:absolute}
+  .page{min-height:auto;height:100vh;page-break-after:always;break-after:page}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .mast{display:none}
+}
+@media (max-width:920px){.ghost-word{font-size:34vw !important}}
+</style>
+</head>
+<body>
+
+<div class="grain"><svg xmlns="http://www.w3.org/2000/svg"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></div>
+<header class="mast">
+  <span class="mast__brand">Pâmylla Lima</span>
+  <nav class="mast__nav">
+    <a href="#visao">Visão</a>
+    <a href="#frentes">Frentes</a>
+    <a href="#formato-1">Formato I</a>
+    <a href="#formato-2">Formato II</a>
+    <a href="#investimento">Investimento</a>
+  </nav>
+  <span class="mast__tag">Confidential · 2026</span>
+</header>
+<style>
+  .mast{position:fixed;top:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:12px clamp(20px,4vw,48px);background:linear-gradient(180deg,rgba(5,5,6,0.55),rgba(5,5,6,0.28));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(234,234,229,0.07)}
+  .mast__brand{font-family:var(--font-script);font-size:2rem;color:var(--bone-white);line-height:1}
+  .mast__nav{display:flex;gap:clamp(14px,2.5vw,30px)}
+  .mast__nav a{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(234,234,229,0.65);text-decoration:none;transition:color .4s var(--ease-editorial)}
+  .mast__nav a:hover{color:var(--antique-gold)}
+  .mast__tag{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--antique-gold)}
+  @media(max-width:920px){.mast__tag{display:none}.mast__nav{gap:12px}.mast__nav a{font-size:0.56rem}}
+</style>
+
+<!-- ============================================================
+     01 — CAPA
+     ============================================================ -->
+<section class="page cover">
+  <div class="cover__photo photo-block">
+    <div class="pgrain"></div>
+    <span class="photo-block__tag">Confidential · 001</span>
+  </div>
+  <div class="cover__veil"></div>
+  <img class="cover__logo" src="3ca66c9f-419a-4b53-af34-68a84cd3007e.png" alt="">
+  <div class="cover__content">
+    <span class="kicker" style="margin-bottom:34px">Proposta de parceria · Dois formatos · 2026</span>
+    <h1 class="cover__title t-display">Crescimento<br>Editorial<br><span class="hl">&amp;</span> Inteligência<br>de Negócio</h1>
+    <p class="cover__sub">Business Proposal · Publisher Edition</p>
+  </div>
+  <div class="cover__foot">
+    <span>Pâmylla Lima</span>
+    <span class="cover__foot-script">com direção,</span>
+    <span>2026</span>
+  </div>
+  <span class="pageno">01 / 17</span>
+</section>
+<style>
+  .cover{background:var(--grad-tension)}
+  .cover__photo{position:absolute;inset:0;background-image:url('magnific_use-os-nomes-exatamente-c_iAOFDZu3uK.jpeg');background-size:cover;background-position:center 24%;filter:blur(2px) contrast(1.06) brightness(0.86) saturate(0.85)}
+  .cover__photo::before{background:radial-gradient(80% 55% at 55% 30%,rgba(5,5,5,0) 40%,rgba(5,5,5,0.5) 100%),linear-gradient(180deg,rgba(5,5,5,0.3),rgba(5,5,5,0.76) 92%)}
+  .cover__veil{position:absolute;inset:0;z-index:1;background:linear-gradient(200deg,rgba(5,5,5,0.28) 0%,rgba(5,5,5,0.4) 50%,rgba(19,10,11,0.78) 100%),radial-gradient(120% 90% at 50% 115%,rgba(116,30,36,0.42),transparent 60%)}
+  .cover__logo{position:absolute;top:84px;right:clamp(28px,7vw,96px);width:78px;z-index:3;mix-blend-mode:screen;opacity:0.88;pointer-events:none}
+  .cover__content{position:relative;z-index:2;margin-top:auto;padding:0 clamp(28px,7vw,96px) clamp(90px,12vh,150px)}
+  .cover__title{font-size:clamp(2.4rem,5.2vw,4.7rem);color:var(--bone-white);max-width:13ch;text-shadow:0 10px 60px rgba(0,0,0,0.6)}
+  .cover__title .hl{font-size:0.7em}
+  .cover__sub{font-family:var(--font-mono);font-size:0.66rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--antique-gold);margin-top:30px}
+  .cover__foot{position:absolute;bottom:26px;left:clamp(28px,7vw,96px);right:clamp(28px,7vw,96px);z-index:2;display:flex;justify-content:flex-start;gap:40px;align-items:baseline;font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(234,234,229,0.55)}
+  .cover__foot-script{font-family:var(--font-script);font-size:2rem;letter-spacing:0;text-transform:none;color:var(--bone-white);opacity:0.85}
+  @media(max-width:920px){.cover__logo{width:56px;top:72px}}
+</style>
+
+<!-- ============================================================
+     02 — VISÃO
+     ============================================================ -->
+<section class="page page--tension visao" id="visao">
+  <span class="ghost-word visao__ghost">02</span>
+  <div class="page__pad visao__grid">
+    <div class="visao__quote">
+      <div class="pgrain"></div>
+      <p class="visao__quote-t">I was born<br>to tell stories.</p>
+      <span class="visao__quote-tag">Arquivo · 002</span>
+    </div>
+    <div class="visao__text">
+      <h2 class="visao__statement">
+        Empresas de mídia não crescem porque produzem mais.<br><br>
+        Crescem quando o conhecimento <em>vira sistema.</em>
+      </h2>
+      <p class="visao__closing">No modelo publisher, crescimento não depende apenas de publicar.<br>Depende da qualidade das decisões sobre categorias, pautas,<br>intenção de busca, dados, eficiência e <b>monetização</b>.</p>
+    </div>
+  </div>
+  <span class="pageno">02 / 17</span>
+</section>
+<style>
+  .visao__ghost{bottom:-0.22em;right:-0.05em;font-size:clamp(9rem,24vw,24rem);color:rgba(234,234,229,0.035)}
+  .visao__grid{display:grid;grid-template-columns:0.58fr 1.42fr;gap:clamp(40px,6vw,90px);align-items:center}
+  .visao__quote{position:relative;aspect-ratio:1/1.05;max-height:54vh;background:linear-gradient(165deg,#e9e4d8 0%,#ded8ca 100%);box-shadow:var(--shadow-light-card);display:flex;align-items:center;justify-content:center;transform:rotate(-1.2deg);transition:transform 1.2s var(--ease-editorial)}
+  .visao__quote:hover{transform:rotate(0deg)}
+  .visao__quote .pgrain{opacity:0.22}
+  .visao__quote-t{font-family:var(--font-accent);font-weight:500;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.45;letter-spacing:0.01em;color:#211d18;text-align:center;padding:0 clamp(20px,3vw,44px);position:relative;z-index:2}
+  .visao__quote-tag{position:absolute;bottom:18px;left:22px;z-index:2;font-family:var(--font-mono);font-size:0.56rem;letter-spacing:0.24em;text-transform:uppercase;color:rgba(33,29,24,0.45)}
+  .visao__statement{font-family:var(--font-editorial);font-weight:500;font-style:normal;font-size:clamp(1.7rem,3.4vw,3rem);line-height:1.28;color:var(--bone-white);max-width:24ch;margin-bottom:56px}
+  .visao__statement em{font-family:var(--font-accent);font-style:italic;color:var(--paper-beige)}
+  .visao__closing{font-family:var(--font-mono);font-size:clamp(0.8rem,1.05vw,0.94rem);line-height:2.05;letter-spacing:0.05em;color:var(--warm-taupe)}
+  .visao__closing b{color:var(--antique-gold);font-weight:500}
+  @media(max-width:920px){.visao__grid{grid-template-columns:1fr}.visao__quote{max-height:none;max-width:320px;margin:0 auto}}
+</style>
+
+<!-- ============================================================
+     03 — DIAGNÓSTICO
+     ============================================================ -->
+<section class="page page--wine gargalo">
+  <span class="ghost-word ghost-word--vertical gargalo__ghost">Sistema</span>
+  <div class="page__pad gargalo__grid">
+    <div class="gargalo__left">
+      <span class="kicker" style="margin-bottom:40px">Diagnóstico</span>
+      <h2 class="gargalo__title t-display">O problema raramente é falta de <span class="hl">conteúdo.</span></h2>
+      <p class="gargalo__sub t-editorial">Na maioria das operações editoriais, o verdadeiro gargalo é invisível: esforço, intuição e repetição no lugar de inteligência, método e escala.</p>
+      <p class="gargalo__note">Quando cada área evolui isoladamente,<br>o crescimento deixa de ser exponencial.</p>
+    </div>
+    <div class="gargalo__diagram" data-stagger>
+      <div class="node">Ideias</div><div class="vline"></div>
+      <div class="node rupture">Equipe</div><div class="vline"></div>
+      <div class="node">Produção</div><div class="vline"></div>
+      <div class="node rupture">SEO</div><div class="vline"></div>
+      <div class="node">Distribuição</div><div class="vline"></div>
+      <div class="node rupture">Dados</div><div class="vline"></div>
+      <div class="node node--end">Receita</div>
+      <p class="gargalo__legend">✕ — pontos onde a inteligência se perde entre as áreas</p>
+    </div>
+  </div>
+  <span class="pageno">03 / 17</span>
+</section>
+<style>
+  .gargalo__ghost{top:50%;right:1%;transform:translateY(-50%);font-size:clamp(6rem,11vw,11rem);color:rgba(234,234,229,0.05)}
+  .gargalo__grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:clamp(48px,7vw,110px);align-items:center}
+  .gargalo__title{font-size:clamp(2.1rem,4.2vw,3.8rem);color:var(--bone-white);margin-bottom:30px;max-width:17ch}
+  .gargalo__sub{font-size:clamp(1.02rem,1.45vw,1.26rem);color:var(--paper-beige);max-width:44ch;margin-bottom:52px}
+  .gargalo__note{font-family:var(--font-mono);font-size:0.78rem;line-height:1.9;letter-spacing:0.08em;color:var(--warm-taupe);border-left:1px solid var(--antique-gold);padding-left:22px}
+  .gargalo__diagram{max-width:300px;justify-self:center;width:100%}
+  .gargalo__diagram .node--end{border-color:var(--bone-white);color:var(--bone-white);background:rgba(5,5,5,0.4)}
+  .gargalo__legend{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(234,234,229,0.45);margin-top:26px;text-align:center}
+  @media(max-width:920px){.gargalo__grid{grid-template-columns:1fr}.gargalo__diagram{justify-self:start}.rupture::after{right:-26px}}
+</style>
+
+<!-- ============================================================
+     04 — REENQUADRAMENTO
+     ============================================================ -->
+<section class="page page--wine pensar">
+  <div class="pensar__photo photo-block">
+    <div class="pgrain"></div>
+    <span class="photo-block__tag">Arquivo · 004</span>
+  </div>
+  <div class="pensar__seam"></div>
+  <div class="pensar__text">
+    <span class="kicker" style="margin-bottom:44px">Uma nova forma de operar</span>
+    <h2 class="pensar__title t-display">Você não precisa de alguém que produza <span class="script-accent" style="font-size:1.7em">mais.</span></h2>
+    <p class="pensar__body t-editorial">Precisa evoluir de uma operação sustentada por esforço para uma operação sustentada por <b>inteligência, método e capacidade de escala</b>.</p>
+    <p class="pensar__body2">Essa é a diferença entre aumentar esforço<br>e aumentar capacidade.</p>
+  </div>
+  <span class="pageno">04 / 17</span>
+</section>
+<style>
+  .pensar{flex-direction:row;align-items:stretch}
+  .pensar__photo{flex:0 0 44%;background-image:url('magnific_use-the-uploaded-clone-id_rlHDVSlxtc.png');background-size:cover;background-position:center 12%;filter:saturate(0.62) contrast(1.07) brightness(0.9);transition:filter 1.4s var(--ease-editorial)}
+  .pensar__photo:hover{filter:saturate(0.85) contrast(1.1) brightness(0.96)}
+  .pensar__photo:hover .pgrain{opacity:0.09}
+  .pensar__photo::before{background:radial-gradient(90% 70% at 45% 30%,rgba(5,5,5,0) 42%,rgba(5,5,5,0.5) 100%),linear-gradient(180deg,rgba(5,5,5,0.1),rgba(5,5,5,0.6) 92%)}
+  .pensar__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(270deg,rgba(116,30,36,0.55) 0%,rgba(116,30,36,0) 44%);mix-blend-mode:multiply;pointer-events:none}
+  .pensar__seam{position:absolute;top:0;bottom:0;left:44%;width:9%;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(10,5,6,0.8) 0%,rgba(116,30,36,0) 100%)}
+  .pensar__text{flex:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(72px,8vw,120px) clamp(32px,6vw,90px);position:relative;z-index:3}
+  .pensar__title{font-size:clamp(2rem,3.9vw,3.5rem);color:var(--bone-white);max-width:17ch;margin-bottom:38px}
+  .pensar__body{font-size:clamp(1.1rem,1.7vw,1.42rem);color:var(--paper-beige);max-width:44ch;margin-bottom:30px}
+  .pensar__body b{font-style:normal;font-weight:600;color:var(--bone-white)}
+  .pensar__body2{font-family:var(--font-mono);font-size:0.8rem;line-height:1.95;letter-spacing:0.08em;color:var(--warm-taupe)}
+  @media(max-width:920px){.pensar{flex-direction:column}.pensar__photo{flex:0 0 38vh}.pensar__seam{display:none}}
+</style>
+
+<!-- ============================================================
+     05 — QUEM EU SOU (bone)
+     ============================================================ -->
+<section class="page page--bone quem">
+  <span class="ghost-word quem__ghost">P.</span>
+  <div class="page__pad">
+    <span class="kicker" style="color:var(--deep-merlot);margin-bottom:34px">Definição de papel</span>
+    <h2 class="quem__title t-display">Quem eu sou para este <span class="hl">negócio.</span></h2>
+    <div class="quem__cols">
+      <div class="quem__col">
+        <h3 class="quem__col-t quem__col-t--no">Não sou</h3>
+        <ul class="quem__list quem__list--no">
+          <li>Consultora de inteligência artificial</li>
+          <li>Social media</li>
+          <li>Redatora fixa</li>
+          <li>Gestora operacional</li>
+          <li>Suporte técnico</li>
+          <li>Executora ilimitada</li>
+        </ul>
+      </div>
+      <div class="quem__divider"></div>
+      <div class="quem__col">
+        <h3 class="quem__col-t quem__col-t--yes">Sou</h3>
+        <ul class="quem__list quem__list--yes">
+          <li>Chief Intelligence Partner</li>
+          <li>Designer de sistemas</li>
+          <li>Arquiteta editorial</li>
+          <li>Parceira estratégica</li>
+          <li>Construtora de ativos intelectuais</li>
+          <li>Segunda cabeça do negócio</li>
+        </ul>
+      </div>
+    </div>
+    <div class="quem__highlight">
+      <span class="quem__hl-line t-display">Não vendo horas.</span>
+      <span class="quem__hl-script script-accent">construo capacidade.</span>
+    </div>
+  </div>
+  <span class="pageno">05 / 17</span>
+</section>
+<style>
+  .quem__ghost{top:-0.08em;right:-0.02em;font-size:clamp(10rem,24vw,24rem)}
+  .quem__title{font-size:clamp(2rem,4vw,3.6rem);color:var(--ink-black);margin-bottom:clamp(44px,6vh,72px);max-width:18ch}
+  .quem__cols{display:grid;grid-template-columns:1fr 1px 1fr;gap:clamp(32px,5vw,72px);align-items:start;margin-bottom:clamp(44px,6vh,72px)}
+  .quem__divider{background:rgba(19,14,14,0.2);height:100%;min-height:260px}
+  .quem__col-t{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.26em;text-transform:uppercase;margin-bottom:30px;padding-bottom:14px;border-bottom:1px solid rgba(19,14,14,0.18)}
+  .quem__col-t--no{color:var(--smoke-gray)}
+  .quem__col-t--yes{color:var(--deep-merlot)}
+  .quem__list{list-style:none}
+  .quem__list li{padding:11px 0;border-bottom:1px solid rgba(19,14,14,0.08)}
+  .quem__list--no li{font-family:var(--font-mono);font-size:0.82rem;color:var(--smoke-gray);text-decoration:line-through;text-decoration-color:rgba(154,58,50,0.5);text-decoration-thickness:1px}
+  .quem__list--yes li{font-family:var(--font-accent);font-style:italic;font-size:clamp(1.02rem,1.45vw,1.24rem);color:var(--ink-black)}
+  .quem__highlight{display:flex;align-items:baseline;gap:30px;flex-wrap:wrap;border-top:1px solid rgba(19,14,14,0.18);padding-top:34px}
+  .quem__hl-line{font-size:clamp(1.6rem,2.8vw,2.5rem);color:var(--ink-black)}
+  .quem__hl-script{font-size:clamp(3rem,5.2vw,4.6rem)}
+  @media(max-width:920px){.quem__cols{grid-template-columns:1fr}.quem__divider{display:none}}
+</style>
+
+<!-- ============================================================
+     06 — FRENTES DE ATUAÇÃO (blueprint comum aos dois formatos)
+     ============================================================ -->
+<section class="page page--tension arq" id="frentes">
+  <span class="ghost-word arq__ghost">06</span>
+  <div class="page__pad">
+    <span class="kicker" style="text-align:center;margin-bottom:20px">Frentes de atuação · base dos dois formatos</span>
+    <h2 class="arq__title t-display">Arquitetura da <span class="hl">parceria.</span></h2>
+    <div class="arq__bp">
+      <div class="arq__center">
+        <span class="arq__center-label">Direção<br>Estratégica</span>
+      </div>
+      <div class="arq__grid" data-stagger>
+        <div class="arq__block">
+          <span class="arq__block-num">I</span>
+          <h3 class="arq__block-t">Arquitetura Editorial</h3>
+          <p class="arq__block-i">clusters de SEO · autoridade temática · interligação · calendário de produção e atualização</p>
+        </div>
+        <div class="arq__block">
+          <span class="arq__block-num">II</span>
+          <h3 class="arq__block-t">Sistema Operacional Editorial</h3>
+          <p class="arq__block-i">fluxos · templates · checklists · agentes de IA · documentação</p>
+        </div>
+        <div class="arq__block">
+          <span class="arq__block-num">III</span>
+          <h3 class="arq__block-t">Inteligência de Negócio</h3>
+          <p class="arq__block-i">indicadores · gargalos · ativos subaproveitados · monetização</p>
+        </div>
+        <div class="arq__block">
+          <span class="arq__block-num">IV</span>
+          <h3 class="arq__block-t">Sistema Operacional do Fundador</h3>
+          <p class="arq__block-i">prioridades · rituais de decisão · dashboards · estudo aplicado</p>
+        </div>
+      </div>
+    </div>
+    <p class="arq__foot t-editorial">Quatro frentes. Um único objetivo: aumentar a capacidade intelectual, operacional e estratégica da empresa.</p>
+  </div>
+  <span class="pageno">06 / 17</span>
+</section>
+<style>
+  .arq__ghost{bottom:-0.22em;left:-0.04em;font-size:clamp(9rem,22vw,22rem);color:rgba(234,234,229,0.03)}
+  .arq__title{font-size:clamp(1.9rem,3.6vw,3.2rem);color:var(--bone-white);text-align:center;margin-bottom:clamp(40px,6vh,64px)}
+  .arq__bp{max-width:880px;margin:0 auto;position:relative}
+  .arq__center{width:210px;margin:0 auto;border:1px solid var(--antique-gold);padding:26px 20px;text-align:center;background:rgba(5,5,5,0.4);position:relative;z-index:2}
+  .arq__center::after{content:'';position:absolute;left:50%;top:100%;width:1px;height:36px;background:rgba(176,138,87,0.55)}
+  .arq__center-label{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:1.05rem;line-height:1.25;letter-spacing:0.06em;color:var(--bone-white)}
+  .arq__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(176,138,87,0.35);border:1px solid rgba(176,138,87,0.35);margin-top:36px}
+  .arq__block{background:rgba(10,5,6,0.88);padding:30px 22px 26px;position:relative}
+  .arq__block-num{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:1.9rem;color:var(--oxide-red);display:block;margin-bottom:16px}
+  .arq__block-t{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:0.84rem;letter-spacing:0.05em;line-height:1.35;color:var(--bone-white);margin-bottom:14px;min-height:2.7em}
+  .arq__block-i{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;line-height:1.85;color:var(--warm-taupe);text-transform:uppercase}
+  .arq__foot{text-align:center;font-size:clamp(0.95rem,1.3vw,1.15rem);color:var(--paper-beige);max-width:54ch;margin:clamp(36px,5vh,56px) auto 0}
+  @media(max-width:920px){.arq__grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.arq__grid{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     07 — ARQUITETURA EDITORIAL
+     ============================================================ -->
+<section class="page page--wine cluster">
+  <span class="ghost-word ghost-word--vertical cluster__ghost">Ecossistema</span>
+  <span class="runhead">Frente I</span>
+  <div class="page__pad cluster__grid">
+    <div class="cluster__left">
+      <span class="kicker" style="margin-bottom:40px">Arquitetura Editorial</span>
+      <h2 class="cluster__title t-display">Conteúdo como <span class="hl">patrimônio.</span></h2>
+      <p class="cluster__body t-editorial">A operação deixa de produzir por demanda ou oportunidade isolada e passa a construir uma arquitetura com clareza, profundidade e <b>valor acumulado</b>.</p>
+      <p class="cluster__note">expansão de categorias estratégicas · clusters de SEO · intenção de busca · interligação entre artigos · lacunas editoriais · priorização por potencial · calendário de produção e atualização</p>
+    </div>
+    <div class="cluster__map">
+      <svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa de clusters editoriais">
+        <g stroke="rgba(176,138,87,0.4)" stroke-width="1">
+          <line x1="210" y1="200" x2="90"  y2="70"/>
+          <line x1="210" y1="200" x2="320" y2="60"/>
+          <line x1="210" y1="200" x2="370" y2="190"/>
+          <line x1="210" y1="200" x2="330" y2="330"/>
+          <line x1="210" y1="200" x2="110" y2="330"/>
+          <line x1="210" y1="200" x2="45"  y2="195"/>
+          <line x1="90" y1="70" x2="320" y2="60" stroke-dasharray="3 5" stroke="rgba(234,234,229,0.2)"/>
+          <line x1="330" y1="330" x2="110" y2="330" stroke-dasharray="3 5" stroke="rgba(234,234,229,0.2)"/>
+        </g>
+        <g>
+          <circle cx="210" cy="200" r="52" fill="rgba(5,5,5,0.5)" stroke="#B08A57" stroke-width="1"/>
+          <circle cx="90"  cy="70"  r="34" fill="rgba(5,5,5,0.35)" stroke="rgba(176,138,87,0.6)" stroke-width="1"/>
+          <circle cx="320" cy="60"  r="30" fill="rgba(5,5,5,0.35)" stroke="rgba(176,138,87,0.6)" stroke-width="1"/>
+          <circle cx="370" cy="190" r="26" fill="rgba(5,5,5,0.35)" stroke="rgba(176,138,87,0.6)" stroke-width="1"/>
+          <circle cx="330" cy="330" r="34" fill="rgba(5,5,5,0.35)" stroke="rgba(176,138,87,0.6)" stroke-width="1"/>
+          <circle cx="110" cy="330" r="28" fill="rgba(5,5,5,0.35)" stroke="rgba(176,138,87,0.6)" stroke-width="1"/>
+          <circle cx="45"  cy="195" r="22" fill="rgba(5,5,5,0.35)" stroke="rgba(154,58,50,0.8)" stroke-width="1" stroke-dasharray="4 3"/>
+        </g>
+        <g font-family="JetBrains Mono, monospace" fill="#EAEAE5" text-anchor="middle" font-size="8.5" letter-spacing="1">
+          <text x="210" y="197" font-size="9.5" fill="#EAEAE5">AUTORIDADE</text>
+          <text x="210" y="210" font-size="9.5" fill="#EAEAE5">TEMÁTICA</text>
+          <text x="90"  y="67">CLUSTERS</text>
+          <text x="90"  y="79" fill="#9D958D" font-size="7">pilares</text>
+          <text x="320" y="57">SEO</text>
+          <text x="320" y="69" fill="#9D958D" font-size="7">intenção</text>
+          <text x="370" y="193">SAZONAL</text>
+          <text x="330" y="327">CALENDÁRIO</text>
+          <text x="330" y="339" fill="#9D958D" font-size="7">produção · atualização</text>
+          <text x="110" y="327">INTERLIGAÇÃO</text>
+          <text x="45"  y="192" fill="#D6C4A8">LACUNAS</text>
+          <text x="45"  y="204" fill="#9D958D" font-size="7">a mapear</text>
+        </g>
+      </svg>
+      <p class="cluster__legend">mapa de clusters — cada categoria alimenta a autoridade do todo</p>
+    </div>
+  </div>
+  <span class="pageno">07 / 17</span>
+</section>
+<style>
+  .cluster__ghost{top:50%;left:0.5%;transform:translateY(-50%);font-size:clamp(4.5rem,8vw,8rem);color:rgba(234,234,229,0.05)}
+  .cluster__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(44px,6vw,90px);align-items:center}
+  .cluster__left{padding-left:clamp(0px,4vw,60px)}
+  .cluster__title{font-size:clamp(2rem,3.8vw,3.4rem);color:var(--bone-white);margin-bottom:34px}
+  .cluster__body{font-size:clamp(1.05rem,1.5vw,1.3rem);color:var(--paper-beige);max-width:42ch;margin-bottom:40px}
+  .cluster__body b{font-style:normal;font-weight:600;color:var(--bone-white)}
+  .cluster__note{font-family:var(--font-mono);font-size:0.66rem;letter-spacing:0.14em;text-transform:uppercase;line-height:2.1;color:var(--warm-taupe);border-left:1px solid var(--antique-gold);padding-left:22px;max-width:44ch}
+  .cluster__map svg{width:100%;max-width:480px;display:block;margin:0 auto}
+  .cluster__legend{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(234,234,229,0.45);text-align:center;margin-top:20px}
+  @media(max-width:920px){.cluster__grid{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     08 — SISTEMA OPERACIONAL EDITORIAL (bone)
+     ============================================================ -->
+<section class="page page--bone fluxo">
+  <span class="ghost-word fluxo__ghost">08</span>
+  <span class="runhead">Frente II</span>
+  <div class="page__pad">
+    <span class="kicker" style="color:var(--deep-merlot);margin-bottom:34px">Sistema Operacional Editorial</span>
+    <div class="fluxo__head">
+      <h2 class="fluxo__title t-display">Uma operação que aprende, melhora e <span class="hl">escala.</span></h2>
+      <p class="fluxo__sub t-editorial">Menos improviso, menos retrabalho, menos processos dispersos. Uma operação <b>previsível, documentada e inteligente</b> — com IA integrada onde ela realmente rende.</p>
+    </div>
+    <div class="fluxo__chain" data-stagger>
+      <span class="fluxo__step">Pesquisa</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Pauta</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Briefing</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step fluxo__step--ia">Agentes de IA</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Produção</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Revisão</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Publicação</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">SEO on-page</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Dados</span><span class="fluxo__arrow">→</span>
+      <span class="fluxo__step">Atualização</span><span class="fluxo__arrow fluxo__arrow--loop">↺</span>
+      <span class="fluxo__step fluxo__step--cycle">Novo ciclo</span>
+    </div>
+    <div class="fluxo__boxes">
+      <span class="fluxo__box">Mapeamento de processos</span>
+      <span class="fluxo__box">Templates operacionais</span>
+      <span class="fluxo__box">Checklists</span>
+      <span class="fluxo__box">Agentes especializados</span>
+      <span class="fluxo__box">Automação</span>
+      <span class="fluxo__box">Documentação interna</span>
+    </div>
+    <p class="fluxo__script script-accent">a operação vira método. o método vira ativo.</p>
+  </div>
+  <span class="pageno">08 / 17</span>
+</section>
+<style>
+  .fluxo__ghost{top:-0.1em;right:-0.03em;font-size:clamp(9rem,22vw,22rem)}
+  .fluxo__head{max-width:860px;margin-bottom:clamp(44px,6vh,70px)}
+  .fluxo__title{font-size:clamp(1.9rem,3.8vw,3.4rem);color:var(--ink-black);margin-bottom:26px;max-width:22ch}
+  .fluxo__sub{font-size:clamp(1.02rem,1.45vw,1.26rem);color:var(--charcoal-brown);max-width:52ch}
+  .fluxo__sub b{font-style:normal;font-weight:600;color:var(--deep-merlot)}
+  .fluxo__chain{display:flex;flex-wrap:wrap;align-items:center;gap:12px 10px;max-width:900px;margin-bottom:clamp(36px,5vh,56px)}
+  .fluxo__step{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-black);border:1px solid rgba(19,14,14,0.3);padding:10px 16px;background:rgba(255,255,255,0.4)}
+  .fluxo__step--ia{border-color:var(--deep-merlot);color:var(--deep-merlot)}
+  .fluxo__step--cycle{background:var(--deep-merlot);color:var(--bone-white);border-color:var(--deep-merlot)}
+  .fluxo__arrow{font-family:var(--font-mono);font-size:0.8rem;color:var(--smoke-gray)}
+  .fluxo__arrow--loop{color:var(--deep-merlot);font-size:1.1rem}
+  .fluxo__boxes{display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(19,14,14,0.15);padding-top:30px;margin-bottom:34px}
+  .fluxo__box{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--charcoal-brown);border:1px dashed rgba(19,14,14,0.35);padding:8px 14px}
+  .fluxo__script{font-size:clamp(2.6rem,4.2vw,3.8rem)}
+</style>
+
+<!-- ============================================================
+     09 — INTELIGÊNCIA DE NEGÓCIO (dashboard noir)
+     ============================================================ -->
+<section class="page page--tension dash">
+  <span class="ghost-word dash__ghost">dados</span>
+  <span class="runhead">Frente III</span>
+  <div class="page__pad">
+    <span class="kicker" style="margin-bottom:34px">Inteligência de Negócio</span>
+    <div class="dash__head">
+      <h2 class="dash__title t-display">Dado que não vira decisão é <span class="hl">ruído.</span></h2>
+      <p class="dash__sub t-editorial">Observações e oportunidades não podem ficar soltas.<br>Precisam virar <b>decisão, processo e evolução</b>.</p>
+    </div>
+    <div class="dash__grid" data-stagger>
+      <div class="dash__w">
+        <span class="dash__w-label">Tempo médio de leitura</span>
+        <span class="dash__w-val">4:38</span>
+        <svg viewBox="0 0 120 34" preserveAspectRatio="none" class="dash__spark"><polyline points="0,28 15,26 30,27 45,22 60,23 75,18 90,14 105,12 120,8" fill="none" stroke="#B08A57" stroke-width="1.2"/></svg>
+      </div>
+      <div class="dash__w">
+        <span class="dash__w-label">CTR orgânico</span>
+        <span class="dash__w-val">3.2%</span>
+        <svg viewBox="0 0 120 34" preserveAspectRatio="none" class="dash__spark"><polyline points="0,24 15,25 30,20 45,21 60,17 75,18 90,13 105,11 120,9" fill="none" stroke="#9A3A32" stroke-width="1.2"/></svg>
+      </div>
+      <div class="dash__w dash__w--heat">
+        <span class="dash__w-label">Permanência por cluster</span>
+        <div class="dash__heat">
+          <i style="opacity:.95"></i><i style="opacity:.55"></i><i style="opacity:.8"></i><i style="opacity:.3"></i><i style="opacity:.7"></i>
+          <i style="opacity:.45"></i><i style="opacity:.9"></i><i style="opacity:.25"></i><i style="opacity:.6"></i><i style="opacity:.85"></i>
+          <i style="opacity:.35"></i><i style="opacity:.75"></i><i style="opacity:.5"></i><i style="opacity:.95"></i><i style="opacity:.4"></i>
+        </div>
+      </div>
+      <div class="dash__w dash__w--list">
+        <span class="dash__w-label">Decisões que esta frente orienta</span>
+        <ul class="dash__list">
+          <li>Onde estão os gargalos — e o que eliminá-los libera</li>
+          <li>Quais ativos editoriais estão subaproveitados</li>
+          <li>Quais categorias têm potencial real de monetização</li>
+          <li>Quais hipóteses testar, em que ordem, com que critério</li>
+          <li>Onde a energia da equipe rende mais</li>
+        </ul>
+      </div>
+    </div>
+    <p class="dash__foot">análise contínua da operação · revisão de indicadores · priorização de oportunidades</p>
+  </div>
+  <span class="pageno">09 / 17</span>
+</section>
+<style>
+  .dash__ghost{bottom:-0.2em;right:-0.04em;font-size:clamp(8rem,18vw,18rem);color:rgba(234,234,229,0.03)}
+  .dash__head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(36px,5vh,54px)}
+  .dash__title{font-size:clamp(1.9rem,3.6vw,3.2rem);color:var(--bone-white);max-width:20ch}
+  .dash__sub{font-size:clamp(0.95rem,1.3vw,1.15rem);color:var(--paper-beige);text-align:right}
+  .dash__sub b{font-style:normal;font-weight:600;color:var(--antique-gold)}
+  .dash__grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:1px;background:rgba(176,138,87,0.25);border:1px solid rgba(176,138,87,0.25);max-width:980px}
+  .dash__w{background:rgba(10,5,6,0.92);padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+  .dash__w--heat{grid-column:3;grid-row:1 / span 2}
+  .dash__w--list{grid-column:1 / span 2}
+  .dash__w-label{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--warm-taupe)}
+  .dash__w-val{font-family:var(--font-display);font-weight:300;font-style:italic;font-size:2.6rem;line-height:1;color:var(--bone-white)}
+  .dash__spark{width:100%;height:34px}
+  .dash__heat{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;flex:1;align-content:start}
+  .dash__heat i{display:block;aspect-ratio:1;background:var(--deep-merlot)}
+  .dash__list{list-style:none}
+  .dash__list li{font-family:var(--font-editorial);font-style:italic;font-size:clamp(0.92rem,1.2vw,1.05rem);color:var(--paper-beige);padding:9px 0;border-bottom:1px solid rgba(234,234,229,0.08)}
+  .dash__list li:last-child{border-bottom:none}
+  .dash__foot{font-family:var(--font-mono);font-size:0.66rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--antique-gold);margin-top:clamp(28px,4vh,44px)}
+  @media(max-width:920px){.dash__grid{grid-template-columns:1fr}.dash__w--heat{grid-column:1;grid-row:auto}.dash__w--list{grid-column:1}.dash__sub{text-align:left}}
+</style>
+
+<!-- ============================================================
+     10 — SISTEMA OPERACIONAL DO FUNDADOR
+     ============================================================ -->
+<section class="page page--wine founder">
+  <div class="founder__bg photo-block">
+    <div class="pgrain"></div>
+  </div>
+  <span class="ghost-word ghost-word--vertical founder__ghost">Foco</span>
+  <span class="runhead">Frente IV</span>
+  <div class="page__pad">
+    <span class="kicker" style="margin-bottom:34px">Sistema Operacional do Fundador</span>
+    <h2 class="founder__title t-display">Rotina executiva com <span class="hl">clareza.</span></h2>
+    <p class="founder__sub t-editorial">Não é controlar agenda, nem criar dependência. É aumentar a qualidade das decisões e sustentar <b>foco, repertório e execução</b>.</p>
+    <div class="founder__cockpit" data-stagger>
+      <div class="founder__cell founder__cell--wide">
+        <span class="founder__cell-l">Fluxo semanal</span>
+        <div class="founder__week">
+          <span>seg<br><i>decisão</i></span><span>ter<br><i>produção</i></span><span>qua<br><i>revisão</i></span><span>qui<br><i>dados</i></span><span>sex<br><i>ritual</i></span>
+        </div>
+      </div>
+      <div class="founder__cell"><span class="founder__cell-l">Prioridades</span><p>arquitetura semanal do que importa</p></div>
+      <div class="founder__cell"><span class="founder__cell-l">Projetos</span><p>o que delegar, pausar, aprofundar ou eliminar</p></div>
+      <div class="founder__cell"><span class="founder__cell-l">Dashboards</span><p>Notion ou sistema de gestão escolhido</p></div>
+      <div class="founder__cell"><span class="founder__cell-l">Decisão</span><p>IA aplicada à análise e ao planejamento</p></div>
+      <div class="founder__cell"><span class="founder__cell-l">Rituais</span><p>revisão e tomada de decisão com cadência</p></div>
+      <div class="founder__cell"><span class="founder__cell-l">Estudo</span><p>rotina de estudo aplicado ao negócio</p></div>
+    </div>
+    <p class="founder__script script-accent">quando o fundador decide melhor, toda a empresa cresce.</p>
+  </div>
+  <span class="pageno">10 / 17</span>
+</section>
+<style>
+  .founder__bg{position:absolute;inset:0;opacity:0.42;background-image:url('4.jpg');background-size:cover;background-position:center 28%;filter:blur(1.6px) contrast(1.05) grayscale(0.3)}
+  .founder__bg::before{background:linear-gradient(180deg,rgba(78,19,24,0.66),rgba(30,8,10,0.9) 90%)}
+  .founder__ghost{top:50%;right:1%;transform:translateY(-50%);font-size:clamp(5rem,9vw,9rem);color:rgba(234,234,229,0.06)}
+  .founder__title{font-size:clamp(1.9rem,3.8vw,3.4rem);color:var(--bone-white);margin-bottom:26px;max-width:18ch}
+  .founder__sub{font-size:clamp(1rem,1.4vw,1.25rem);color:var(--paper-beige);max-width:48ch;margin-bottom:clamp(36px,5vh,54px)}
+  .founder__sub b{font-style:normal;font-weight:600;color:var(--bone-white)}
+  .founder__cockpit{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(234,234,229,0.18);border:1px solid rgba(234,234,229,0.18);max-width:880px;margin-bottom:clamp(30px,4vh,44px);position:relative;z-index:2}
+  .founder__cell{background:rgba(19,7,8,0.88);padding:20px 20px 18px}
+  .founder__cell--wide{grid-column:1 / -1;background:rgba(10,4,5,0.92)}
+  .founder__cell-l{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--antique-gold);display:block;margin-bottom:10px}
+  .founder__cell p{font-family:var(--font-editorial);font-style:italic;font-size:0.92rem;line-height:1.5;color:var(--paper-beige)}
+  .founder__week{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;text-align:center;font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--warm-taupe)}
+  .founder__week i{display:block;font-style:normal;color:var(--bone-white);margin-top:6px;font-size:0.66rem}
+  .founder__script{font-size:clamp(2.6rem,4vw,3.6rem)}
+  @media(max-width:920px){.founder__cockpit{grid-template-columns:1fr 1fr}.founder__week{grid-template-columns:repeat(3,1fr);gap:10px}}
+</style>
+
+<!-- ============================================================
+     11 — MODELO DE ATUAÇÃO (bone)
+     ============================================================ -->
+<section class="page page--bone modelo" id="modelo">
+  <span class="ghost-word modelo__ghost">11</span>
+  <div class="page__pad">
+    <span class="kicker" style="color:var(--deep-merlot);margin-bottom:34px">Modelo de atuação</span>
+    <h2 class="modelo__title t-display">O que está — e o que não está — no <span class="hl">escopo.</span></h2>
+    <div class="modelo__cols">
+      <div>
+        <h3 class="modelo__col-t modelo__col-t--yes">Meu papel</h3>
+        <ul class="modelo__list modelo__list--yes">
+          <li>Desenhar estratégias e priorizar iniciativas</li>
+          <li>Construir sistemas e organizar processos</li>
+          <li>Estruturar a inteligência editorial</li>
+          <li>Identificar gargalos e revisar indicadores</li>
+          <li>Incorporar IA de forma inteligente à operação</li>
+          <li>Orientar decisões e acompanhar a implementação</li>
+          <li>Construir ferramentas, documentos e fluxos</li>
+          <li>Apoiar a evolução contínua da operação</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="modelo__col-t modelo__col-t--no">Não faz parte</h3>
+        <ul class="modelo__list modelo__list--no">
+          <li>Execução operacional recorrente</li>
+          <li>Produção ilimitada de conteúdo ou redação fixa</li>
+          <li>Gestão diária da equipe</li>
+          <li>Demandas avulsas sem priorização estratégica</li>
+          <li>Substituição de colaboradores internos</li>
+          <li>Atuação como social media ou assistente pessoal</li>
+          <li>Gestão técnica avançada de sites e alterações em código</li>
+          <li>Configuração avançada de plataformas de monetização</li>
+        </ul>
+      </div>
+    </div>
+    <div class="modelo__obs">
+      <p class="t-editorial">O foco está em construir uma estrutura <b>utilizável</b>, não apenas conceitual — um sistema que possa ser aplicado na rotina.</p>
+      <p class="modelo__obs2">Demandas técnicas ou operacionais fora das frentes priorizadas poderão ser avaliadas separadamente.</p>
+    </div>
+  </div>
+  <span class="pageno">11 / 17</span>
+</section>
+<style>
+  .modelo__ghost{bottom:-0.16em;right:-0.02em;font-size:clamp(9rem,20vw,20rem)}
+  .modelo__title{font-size:clamp(1.8rem,3.4vw,3rem);color:var(--ink-black);margin-bottom:clamp(40px,5vh,60px);max-width:24ch}
+  .modelo__cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,80px);margin-bottom:clamp(36px,5vh,54px)}
+  .modelo__col-t{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.26em;text-transform:uppercase;margin-bottom:24px;padding-bottom:12px;border-bottom:1px solid rgba(19,14,14,0.18)}
+  .modelo__col-t--yes{color:var(--deep-merlot)}
+  .modelo__col-t--no{color:var(--smoke-gray)}
+  .modelo__list{list-style:none}
+  .modelo__list li{padding:10px 0 10px 26px;border-bottom:1px solid rgba(19,14,14,0.07);position:relative;font-size:0.92rem}
+  .modelo__list--yes li{font-family:var(--font-ui);font-weight:500;color:var(--ink-black)}
+  .modelo__list--yes li::before{content:'✔';position:absolute;left:0;color:var(--deep-merlot);font-size:0.75rem}
+  .modelo__list--no li{font-family:var(--font-mono);font-size:0.78rem;color:var(--smoke-gray)}
+  .modelo__list--no li::before{content:'—';position:absolute;left:0;color:var(--oxide-red)}
+  .modelo__obs{border-top:1px solid rgba(19,14,14,0.18);padding-top:30px;max-width:780px}
+  .modelo__obs .t-editorial{font-size:clamp(1.1rem,1.6vw,1.35rem);color:var(--ink-black);margin-bottom:16px}
+  .modelo__obs b{font-style:normal;font-weight:600;color:var(--deep-merlot)}
+  .modelo__obs2{font-family:var(--font-mono);font-size:0.74rem;letter-spacing:0.06em;line-height:1.9;color:var(--charcoal-brown)}
+  @media(max-width:920px){.modelo__cols{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     12 — RITMO DA PARCERIA (ciclo de 6 meses)
+     ============================================================ -->
+<section class="page page--wine road">
+  <span class="ghost-word road__ghost">6</span>
+  <div class="page__pad">
+    <span class="kicker" style="margin-bottom:34px">Ritmo da parceria</span>
+    <h2 class="road__title t-display">Seis meses. Um ciclo <span class="hl">completo.</span></h2>
+    <p class="road__sub t-editorial">A parceria acontece de forma contínua: diagnóstico, construção, implementação, adoção e evolução dos sistemas desenvolvidos ao longo do projeto.</p>
+    <div class="road__line" data-stagger>
+      <div class="road__stage">
+        <span class="road__m">Mês 1</span><span class="road__dot"></span>
+        <h3 class="road__st">Diagnóstico</h3>
+        <p class="road__sd">Leitura completa da operação: conteúdo, dados, processos, equipe, gargalos.</p>
+      </div>
+      <div class="road__stage">
+        <span class="road__m">Mês 2</span><span class="road__dot"></span>
+        <h3 class="road__st">Construção</h3>
+        <p class="road__sd">Desenho dos sistemas: mapa editorial, fluxos, ferramentas, indicadores.</p>
+      </div>
+      <div class="road__stage">
+        <span class="road__m">Mês 3</span><span class="road__dot"></span>
+        <h3 class="road__st">Implementação</h3>
+        <p class="road__sd">Os sistemas entram em operação. A equipe adota os novos fluxos.</p>
+      </div>
+      <div class="road__stage">
+        <span class="road__m">Mês 4</span><span class="road__dot"></span>
+        <h3 class="road__st">Ajuste</h3>
+        <p class="road__sd">Os dados corrigem o desenho. O que funciona é reforçado; o que não, cortado.</p>
+      </div>
+      <div class="road__stage">
+        <span class="road__m">Mês 5</span><span class="road__dot"></span>
+        <h3 class="road__st">Escala</h3>
+        <p class="road__sd">Volume cresce sobre estrutura validada — sem sacrificar qualidade.</p>
+      </div>
+      <div class="road__stage">
+        <span class="road__m">Mês 6</span><span class="road__dot road__dot--end"></span>
+        <h3 class="road__st">Consolidação</h3>
+        <p class="road__sd">Documentação final. A empresa executa melhor — mesmo sem depender de mim.</p>
+      </div>
+    </div>
+    <div class="road__inclui">
+      <span class="road__inclui-l">Durante todo o ciclo</span>
+      <p>Reuniões estratégicas semanais · direcionamento assíncrono dentro do escopo · revisão periódica de indicadores · priorização de iniciativas · construção de ferramentas, documentos e fluxos · acompanhamento da implementação</p>
+    </div>
+  </div>
+  <span class="pageno">12 / 17</span>
+</section>
+<style>
+  .road__ghost{bottom:-0.18em;left:-0.02em;font-size:clamp(12rem,30vw,30rem);color:rgba(234,234,229,0.045)}
+  .road__title{font-size:clamp(2rem,3.8vw,3.4rem);color:var(--bone-white);margin-bottom:26px}
+  .road__sub{font-size:clamp(0.95rem,1.3vw,1.15rem);color:var(--paper-beige);max-width:60ch;margin-bottom:clamp(40px,5vh,60px)}
+  .road__line{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,2vw,28px);position:relative;margin-bottom:clamp(36px,5vh,52px)}
+  .road__line::before{content:'';position:absolute;top:44px;left:2%;right:2%;height:1px;background:rgba(176,138,87,0.45)}
+  .road__stage{position:relative;padding-top:64px}
+  .road__m{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--antique-gold);position:absolute;top:14px;left:0}
+  .road__dot{position:absolute;top:39px;left:0;width:11px;height:11px;border-radius:50%;border:1px solid var(--antique-gold);background:var(--deep-merlot)}
+  .road__dot--end{background:var(--antique-gold)}
+  .road__st{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:clamp(0.85rem,1.2vw,1.05rem);letter-spacing:0.04em;color:var(--bone-white);margin-bottom:12px}
+  .road__sd{font-family:var(--font-mono);font-size:0.64rem;line-height:1.8;letter-spacing:0.04em;color:var(--warm-taupe)}
+  .road__inclui{border-top:1px solid rgba(234,234,229,0.15);padding-top:26px;max-width:880px}
+  .road__inclui-l{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--antique-gold);display:block;margin-bottom:12px}
+  .road__inclui p{font-family:var(--font-editorial);font-style:italic;font-size:clamp(0.92rem,1.2vw,1.05rem);line-height:1.8;color:var(--paper-beige)}
+  @media(max-width:920px){.road__line{grid-template-columns:1fr 1fr}.road__line::before{display:none}.road__dot{display:none}.road__stage{padding-top:34px}}
+</style>
+
+<!-- ============================================================
+     13 — FORMATO I
+     ============================================================ -->
+<section class="page page--tension fmt1" id="formato-1">
+  <span class="ghost-word fmt1__ghost">I</span>
+  <div class="page__pad">
+    <span class="kicker" style="margin-bottom:26px">Formato de Parceria I</span>
+    <h2 class="fmt1__title t-display">Direção Estratégica de Crescimento <span class="hl">Editorial.</span></h2>
+    <p class="fmt1__para t-editorial">Para operações publisher que já funcionam e querem uma estrutura editorial mais <b>inteligente, organizada e preparada para escalar</b> — sem depender apenas de volume de produção.</p>
+    <div class="fmt1__grid" data-stagger>
+      <div class="fmt1__item">
+        <span class="fmt1__item-n">01</span>
+        <p>As quatro frentes de atuação: arquitetura editorial, sistema operacional, inteligência de negócio e rotina executiva do fundador.</p>
+      </div>
+      <div class="fmt1__item">
+        <span class="fmt1__item-n">02</span>
+        <p>Reuniões estratégicas semanais e direcionamento assíncrono contínuo dentro do escopo.</p>
+      </div>
+      <div class="fmt1__item">
+        <span class="fmt1__item-n">03</span>
+        <p>Construção de ferramentas, fluxos, documentos e sistemas — entregues para uso, não como conceito.</p>
+      </div>
+      <div class="fmt1__item">
+        <span class="fmt1__item-n">04</span>
+        <p>Acompanhamento da implementação, revisão de indicadores e ajuste de rota conforme a operação evolui.</p>
+      </div>
+    </div>
+    <p class="fmt1__foot">contrato mínimo de 6 meses · investimento na página 16</p>
+  </div>
+  <span class="pageno">13 / 17</span>
+</section>
+<style>
+  .fmt1__ghost{top:50%;right:2%;transform:translateY(-50%);font-size:clamp(14rem,34vw,34rem);color:rgba(234,234,229,0.04)}
+  .fmt1__title{font-size:clamp(2rem,3.9vw,3.5rem);color:var(--bone-white);max-width:20ch;margin-bottom:28px}
+  .fmt1__para{font-size:clamp(1.05rem,1.5vw,1.3rem);color:var(--paper-beige);max-width:52ch;margin-bottom:clamp(40px,5vh,60px)}
+  .fmt1__para b{font-style:normal;font-weight:600;color:var(--bone-white)}
+  .fmt1__grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(176,138,87,0.3);border:1px solid rgba(176,138,87,0.3);max-width:880px;margin-bottom:clamp(30px,4vh,44px)}
+  .fmt1__item{background:rgba(10,5,6,0.9);padding:26px 24px;display:flex;gap:20px;align-items:flex-start}
+  .fmt1__item-n{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:1.6rem;color:var(--oxide-red);line-height:1}
+  .fmt1__item p{font-family:var(--font-editorial);font-style:italic;font-size:clamp(0.92rem,1.2vw,1.05rem);line-height:1.6;color:var(--paper-beige)}
+  .fmt1__foot{font-family:var(--font-mono);font-size:0.64rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--antique-gold)}
+  @media(max-width:920px){.fmt1__grid{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     14 — FORMATO II · FRACTIONAL CIO
+     ============================================================ -->
+<section class="page page--wine fmt2" id="formato-2">
+  <div class="fmt2__photo photo-block">
+    <div class="pgrain"></div>
+    <span class="photo-block__tag">Arquivo · 014</span>
+  </div>
+  <div class="fmt2__seam"></div>
+  <div class="fmt2__text">
+    <span class="kicker" style="margin-bottom:26px">Formato de Parceria II</span>
+    <h2 class="fmt2__title t-display">Fractional Chief Intelligence <span class="hl">Officer.</span></h2>
+    <p class="fmt2__para t-editorial">Tudo o que existe no Formato I — com um grau maior de <b>proximidade, profundidade analítica e participação nas decisões</b>. Uma liderança estratégica fracionada, operando como segunda cabeça do fundador.</p>
+    <div class="fmt2__blocks" data-stagger>
+      <div class="fmt2__b">
+        <h3>Conselho Estratégico do Negócio</h3>
+        <p>Participação ativa nas decisões relevantes — expansão, novas verticais, produtos, equipe, posicionamento — antes que virem execução.</p>
+      </div>
+      <div class="fmt2__b">
+        <h3>Growth Intelligence</h3>
+        <p>Pesquisa contínua: benchmark nacional e internacional, tendências de conteúdo e SEO, movimentos de concorrentes, oportunidades antes que fiquem óbvias.</p>
+      </div>
+      <div class="fmt2__b">
+        <h3>Arquitetura Avançada de IA</h3>
+        <p>Evolução permanente da infraestrutura: novos agentes, automações, bases de conhecimento e fluxos que aumentam velocidade e profundidade analítica.</p>
+      </div>
+      <div class="fmt2__b">
+        <h3>Executive Business Review</h3>
+        <p>Revisões estratégicas periódicas: performance, produtividade, riscos e prioridades — a operação vista com distância estratégica.</p>
+      </div>
+    </div>
+    <p class="fmt2__foot">inclui integralmente o Formato I · direcionamento assíncrono prioritário</p>
+  </div>
+  <span class="pageno">14 / 17</span>
+</section>
+<style>
+  .fmt2{flex-direction:row;align-items:stretch}
+  .fmt2__photo{flex:0 0 36%;background-image:url('magnific_35mm-analog-fashion-portr_l7KhFkpgv9.png');background-size:cover;background-position:center 22%;filter:saturate(0.7) contrast(1.06) brightness(0.9);transition:filter 1.4s var(--ease-editorial)}
+  .fmt2__photo:hover{filter:saturate(0.9) contrast(1.08) brightness(0.96)}
+  .fmt2__photo:hover .pgrain{opacity:0.09}
+  .fmt2__photo::before{background:radial-gradient(90% 70% at 50% 28%,rgba(5,5,5,0) 42%,rgba(5,5,5,0.5) 100%),linear-gradient(180deg,rgba(5,5,5,0.1),rgba(5,5,5,0.6) 92%)}
+  .fmt2__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(270deg,rgba(116,30,36,0.55) 0%,rgba(116,30,36,0) 44%);mix-blend-mode:multiply;pointer-events:none}
+  .fmt2__seam{position:absolute;top:0;bottom:0;left:36%;width:8%;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(10,5,6,0.8) 0%,rgba(116,30,36,0) 100%)}
+  .fmt2__text{flex:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(72px,7vw,110px) clamp(32px,5vw,80px);position:relative;z-index:3}
+  .fmt2__title{font-size:clamp(1.9rem,3.6vw,3.2rem);color:var(--bone-white);max-width:20ch;margin-bottom:24px}
+  .fmt2__para{font-size:clamp(1rem,1.4vw,1.22rem);color:var(--paper-beige);max-width:56ch;margin-bottom:clamp(32px,4vh,48px)}
+  .fmt2__para b{font-style:normal;font-weight:600;color:var(--bone-white)}
+  .fmt2__blocks{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.5vw,34px);margin-bottom:clamp(28px,4vh,40px)}
+  .fmt2__b h3{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:0.82rem;letter-spacing:0.05em;color:var(--bone-white);margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid rgba(176,138,87,0.4)}
+  .fmt2__b p{font-family:var(--font-mono);font-size:0.68rem;line-height:1.8;letter-spacing:0.03em;color:var(--warm-taupe)}
+  .fmt2__foot{font-family:var(--font-mono);font-size:0.64rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--antique-gold)}
+  @media(max-width:920px){.fmt2{flex-direction:column}.fmt2__photo{flex:0 0 36vh}.fmt2__seam{display:none}.fmt2__blocks{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     15 — O QUE A PARCERIA REPRESENTA (bone)
+     ============================================================ -->
+<section class="page page--bone caps">
+  <span class="ghost-word caps__ghost">15</span>
+  <div class="page__pad">
+    <span class="kicker" style="color:var(--deep-merlot);margin-bottom:34px">Antes de olhar o investimento</span>
+    <h2 class="caps__title t-display">O que esta parceria representa na <span class="hl">prática.</span></h2>
+    <div class="caps__grid" data-stagger>
+      <div class="caps__c">
+        <span class="caps__c-n">01</span>
+        <h3>Capacidade Intelectual</h3>
+        <p>Conhecimento disperso, dados, percepções e repertório organizados em um sistema de crescimento.</p>
+      </div>
+      <div class="caps__c">
+        <span class="caps__c-n">02</span>
+        <h3>Capacidade Operacional</h3>
+        <p>Menos fricção: processos padronizados, fluxos organizados, eficiência real na operação.</p>
+      </div>
+      <div class="caps__c">
+        <span class="caps__c-n">03</span>
+        <h3>Capacidade Estratégica</h3>
+        <p>Decisões apoiadas em dados, contexto, análise e visão de longo prazo.</p>
+      </div>
+      <div class="caps__c">
+        <span class="caps__c-n">04</span>
+        <h3>Capacidade de Escala</h3>
+        <p>Crescer sem aumentar proporcionalmente a complexidade operacional.</p>
+      </div>
+    </div>
+    <p class="caps__script script-accent">capacidade construída não se devolve.</p>
+  </div>
+  <span class="pageno">15 / 17</span>
+</section>
+<style>
+  .caps__ghost{top:-0.1em;right:-0.02em;font-size:clamp(9rem,22vw,22rem)}
+  .caps__title{font-size:clamp(1.9rem,3.6vw,3.2rem);color:var(--ink-black);margin-bottom:clamp(44px,6vh,68px);max-width:22ch}
+  .caps__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);max-width:960px;margin-bottom:clamp(36px,5vh,52px)}
+  .caps__c{border-top:1px solid rgba(19,14,14,0.25);padding-top:22px}
+  .caps__c-n{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:1.5rem;color:var(--deep-merlot);display:block;margin-bottom:12px}
+  .caps__c h3{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:clamp(1rem,1.5vw,1.25rem);letter-spacing:0.03em;color:var(--ink-black);margin-bottom:12px}
+  .caps__c p{font-family:var(--font-mono);font-size:0.76rem;line-height:1.8;color:var(--charcoal-brown);max-width:44ch}
+  .caps__script{font-size:clamp(2.6rem,4.2vw,3.8rem)}
+  @media(max-width:920px){.caps__grid{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     16 — INVESTIMENTO (dois formatos)
+     ============================================================ -->
+<section class="page page--tension invest" id="investimento">
+  <span class="ghost-word invest__ghost">valor</span>
+  <div class="page__pad invest__center">
+    <span class="kicker" style="text-align:center;margin-bottom:20px">Investimento</span>
+    <h2 class="invest__name">Dois formatos. Uma mesma <span class="hl">lógica.</span></h2>
+    <div class="invest__cards" data-stagger>
+      <div class="invest__card">
+        <span class="invest__card-k">Formato I</span>
+        <h3 class="invest__card-t">Direção Estratégica de Crescimento Editorial</h3>
+        <p class="invest__card-d">Sistemas, arquitetura editorial e acompanhamento estratégico contínuo nas quatro frentes.</p>
+        <div class="invest__card-figs">
+          <div><span class="invest__f-l">Mensal</span><span class="invest__f-v">R$ 7.000</span></div>
+          <div><span class="invest__f-l">Ciclo · 6 meses</span><span class="invest__f-v invest__f-v--sm">R$ 42.000</span></div>
+        </div>
+      </div>
+      <div class="invest__card invest__card--full">
+        <span class="invest__card-badge">inclui integralmente o Formato I</span>
+        <span class="invest__card-k">Formato II</span>
+        <h3 class="invest__card-t">Fractional Chief Intelligence Officer</h3>
+        <p class="invest__card-d">Presença executiva na decisão: conselho estratégico, growth intelligence, arquitetura avançada de IA e revisões executivas.</p>
+        <div class="invest__card-figs">
+          <div><span class="invest__f-l">Mensal</span><span class="invest__f-v">R$ 10.000</span></div>
+          <div><span class="invest__f-l">Ciclo · 6 meses</span><span class="invest__f-v invest__f-v--sm">R$ 60.000</span></div>
+        </div>
+      </div>
+    </div>
+    <hr class="invest__rule">
+    <p class="invest__obs t-editorial">O investimento remunera pensamento estratégico, arquitetura de sistemas, acompanhamento executivo e a construção de ativos permanentes.</p>
+    <p class="invest__obs2">Não remunera horas de execução.</p>
+    <p class="invest__next">proposta válida por 15 dias · início sugerido: agosto 2026</p>
+  </div>
+  <span class="pageno">16 / 17</span>
+</section>
+<style>
+  .invest__ghost{top:50%;left:50%;transform:translate(-50%,-50%);font-size:clamp(8rem,20vw,20rem);color:rgba(234,234,229,0.028);white-space:nowrap}
+  .invest__center{align-items:center;text-align:center}
+  .invest__name{font-family:var(--font-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1.15;color:var(--bone-white);margin-bottom:clamp(40px,6vh,64px)}
+  .invest__cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);max-width:920px;width:100%;margin-bottom:clamp(40px,6vh,60px);text-align:left}
+  .invest__card{border:1px solid rgba(176,138,87,0.35);background:rgba(10,5,6,0.82);padding:34px 30px;position:relative;display:flex;flex-direction:column}
+  .invest__card--full{border-color:var(--antique-gold);background:rgba(19,7,8,0.92)}
+  .invest__card-badge{position:absolute;top:-11px;left:28px;font-family:var(--font-mono);font-size:0.56rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-black);background:var(--antique-gold);padding:4px 12px}
+  .invest__card-k{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.26em;text-transform:uppercase;color:var(--antique-gold);margin-bottom:16px}
+  .invest__card-t{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.3;letter-spacing:0.03em;color:var(--bone-white);margin-bottom:16px}
+  .invest__card-d{font-family:var(--font-editorial);font-style:italic;font-size:clamp(0.9rem,1.2vw,1.02rem);line-height:1.6;color:var(--paper-beige);margin-bottom:28px;flex:1}
+  .invest__card-figs{display:flex;gap:clamp(24px,3vw,44px);align-items:flex-end;border-top:1px solid rgba(234,234,229,0.12);padding-top:22px}
+  .invest__f-l{font-family:var(--font-mono);font-size:0.56rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--warm-taupe);display:block;margin-bottom:8px}
+  .invest__f-v{font-family:var(--font-display);font-weight:300;font-style:italic;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1;color:var(--bone-white)}
+  .invest__f-v--sm{font-size:clamp(1.3rem,2vw,1.7rem);color:var(--paper-beige)}
+  .invest__rule{width:60px;height:1px;background:var(--antique-gold);border:none;margin:0 auto 30px;opacity:0.6}
+  .invest__obs{font-size:clamp(0.98rem,1.35vw,1.2rem);color:var(--paper-beige);max-width:52ch;margin:0 auto 18px}
+  .invest__obs2{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--antique-gold)}
+  .invest__next{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(234,234,229,0.4);margin-top:28px}
+  @media(max-width:920px){.invest__cards{grid-template-columns:1fr}}
+</style>
+
+<!-- ============================================================
+     ANEXO — DOCUMENTOS DA PARCERIA
+     ============================================================ -->
+<section class="annex">
+  <div class="annex__inner">
+    <div class="annex__left">
+      <span class="annex__k">Documentos da parceria</span>
+      <p class="annex__d t-editorial">O registro do que já foi conversado acompanha a proposta.</p>
+    </div>
+    <div class="annex__right">
+      <a class="annex__card" href="resumo-conversa-01.html" target="_blank" rel="noopener">
+        <span class="annex__card-n">Anexo 01 · Executive Report</span>
+        <span class="annex__card-t">Resumo Analítico — Conversa 01</span>
+        <span class="annex__card-a">ler no celular →</span>
+      </a>
+      <a class="annex__pdf" href="resumo-analitico-conversa-01.pdf" download>↓ baixar o PDF completo · 5,8 MB</a>
+    </div>
+  </div>
+</section>
+<style>
+  .annex{background:#0a0506;border-top:1px solid rgba(176,138,87,0.2);border-bottom:1px solid rgba(176,138,87,0.2);position:relative;z-index:2}
+  .annex__inner{max-width:1100px;margin:0 auto;padding:clamp(36px,5vh,56px) clamp(28px,7vw,96px);display:flex;justify-content:space-between;align-items:center;gap:clamp(24px,4vw,56px);flex-wrap:wrap}
+  .annex__k{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.26em;text-transform:uppercase;color:var(--antique-gold);display:block;margin-bottom:10px}
+  .annex__d{font-size:clamp(0.95rem,1.3vw,1.1rem);color:var(--paper-beige);max-width:34ch}
+  .annex__card{display:flex;flex-direction:column;gap:8px;text-decoration:none;border:1px solid rgba(176,138,87,0.4);padding:22px 28px;min-width:min(320px,100%);background:rgba(19,7,8,0.6);transition:all .4s var(--ease-editorial)}
+  .annex__card:hover{border-color:var(--antique-gold);background:rgba(19,7,8,0.9);transform:translateY(-2px)}
+  .annex__card-n{font-family:var(--font-mono);font-size:0.56rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--warm-taupe)}
+  .annex__card-t{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:0.95rem;letter-spacing:0.04em;color:var(--bone-white)}
+  .annex__card-a{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--antique-gold)}
+  .annex__right{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+  .annex__pdf{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(234,234,229,0.65);text-decoration:none;text-align:center;transition:color .4s var(--ease-editorial)}
+  .annex__pdf:hover{color:var(--antique-gold)}
+  @media print{.annex{display:none}}
+</style>
+
+<!-- ============================================================
+     17 — FECHAMENTO
+     ============================================================ -->
+<section class="page page--cta final" id="final">
+  <div class="final__photo photo-block">
+    <div class="pgrain"></div>
+  </div>
+  <span class="ghost-word final__ghost">decidir</span>
+  <div class="page__pad final__center">
+    <img class="final__logo" src="3ca66c9f-419a-4b53-af34-68a84cd3007e.png" alt="">
+    <h2 class="final__statement t-display">As melhores empresas não crescem porque executam mais.</h2>
+    <p class="final__script script-accent">crescem porque decidem melhor.</p>
+    <p class="final__sub t-editorial">Sistemas capazes de tomar decisões melhores, aprender continuamente e evoluir com consistência.</p>
+    <a class="btn-final" href="mailto:pamyllacarvalhoshm@gmail.com?subject=Parceria Estratégica — início">Agendar a conversa de início</a>
+    <hr class="final__rule">
+    <p class="final__sig">Pâmylla Lima<small>Chief Intelligence Partner · Musa Editz AI</small></p>
+    <p class="final__foot">“Construindo empresas que aprendem antes de crescer.”</p>
+  </div>
+  <span class="pageno">17 / 17</span>
+</section>
+<style>
+  .final__photo{position:absolute;inset:0;opacity:0.34;background-image:url('3.png');background-size:cover;background-position:center 16%;filter:blur(1.8px) saturate(0.55) brightness(0.85)}
+  .final__photo::before{background:radial-gradient(70% 55% at 50% 34%,rgba(5,5,5,0) 30%,rgba(5,5,5,0.58) 100%),linear-gradient(180deg,rgba(5,5,5,0.4),rgba(5,5,5,0.9) 94%)}
+  .final__ghost{top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--font-script);font-style:normal;font-size:clamp(11rem,26vw,26rem);color:rgba(234,234,229,0.04);white-space:nowrap;letter-spacing:0}
+  .final__center{align-items:center;text-align:center}
+  .final__logo{width:60px;margin:0 auto clamp(28px,4vh,44px);mix-blend-mode:screen;opacity:0.85;display:block}
+  .final__statement{font-size:clamp(1.9rem,4.2vw,3.7rem);color:var(--bone-white);max-width:21ch;margin:0 auto 16px;text-shadow:0 10px 60px rgba(0,0,0,0.6)}
+  .final__script{font-size:clamp(4.2rem,9vw,7.5rem);margin-bottom:clamp(24px,4vh,36px)}
+  .final__sub{font-size:clamp(0.95rem,1.3vw,1.15rem);color:var(--paper-beige);max-width:48ch;margin:0 auto clamp(36px,6vh,56px)}
+  .btn-final{display:inline-block;font-family:var(--font-ui);font-weight:500;font-size:0.8rem;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:var(--ink-black);background:var(--bone-white);padding:19px 42px;border-radius:12px;box-shadow:0 14px 44px rgba(0,0,0,0.35);transition:all .4s var(--ease-editorial);margin-bottom:clamp(40px,6vh,64px)}
+  .btn-final:hover{background:#fff;transform:translateY(-2px);box-shadow:0 20px 56px rgba(0,0,0,0.45)}
+  .final__rule{width:60px;height:1px;background:var(--antique-gold);border:none;margin:0 auto 28px;opacity:0.6}
+  .final__sig{font-family:var(--font-script);font-size:3.2rem;color:var(--bone-white);line-height:1}
+  .final__sig small{display:block;font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--antique-gold);margin-top:14px}
+  .final__foot{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(234,234,229,0.4);margin-top:clamp(32px,5vh,52px)}
+</style>
+
+<style>
+  /* respiração do grão */
+  @keyframes grainPulse{0%,100%{opacity:0.05}50%{opacity:0.072}}
+  .grain{animation:grainPulse 9s ease-in-out infinite}
+  /* reveal editorial por seção */
+  .cover__content,.cover__foot,.page__pad,.pensar__text,.fmt2__text{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--ease-editorial),transform 1.1s var(--ease-editorial)}
+  .in-view .cover__content,.in-view .cover__foot,.in-view .page__pad,.in-view .pensar__text,.in-view .fmt2__text{opacity:1;transform:none}
+  /* stagger de diagramas */
+  [data-stagger]>*{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease-editorial),transform .7s var(--ease-editorial)}
+  .in-view [data-stagger]>*{opacity:1;transform:none}
+  /* ken burns nas fotos de fundo */
+  .cover__photo,.founder__bg,.final__photo{transform:scale(1);transition:transform 20s linear,filter 1.4s var(--ease-editorial)}
+  .in-view .cover__photo,.in-view .founder__bg,.in-view .final__photo{transform:scale(1.05)}
+  /* linhas do mapa de clusters desenham-se */
+  .cluster__map line{stroke-dasharray:320;stroke-dashoffset:320;transition:stroke-dashoffset 2.4s var(--ease-editorial)}
+  .in-view .cluster__map line{stroke-dashoffset:0}
+  @media (prefers-reduced-motion:reduce){
+    .grain{animation:none}
+    .cover__content,.cover__foot,.page__pad,.pensar__text,.fmt2__text,[data-stagger]>*{opacity:1;transform:none;transition:none}
+    .cluster__map line{stroke-dashoffset:0;transition:none}
+  }
+  @media print{
+    .cover__content,.cover__foot,.page__pad,.pensar__text,.fmt2__text,[data-stagger]>*{opacity:1 !important;transform:none !important}
+    .cluster__map line{stroke-dashoffset:0}
+  }
+</style>
+<script>
+  document.querySelectorAll('[data-stagger]').forEach(function(g){
+    Array.prototype.forEach.call(g.children,function(el,i){el.style.transitionDelay=(i*80)+'ms';});
+  });
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in-view');io.unobserve(e.target);}});
+  },{threshold:0.22});
+  document.querySelectorAll('.page').forEach(function(p){io.observe(p);});
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.page').forEach(function(p){p.classList.add('in-view');});}
+</script>
+
+</body>
+</html>
